@@ -18,19 +18,17 @@
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="rays" viewBox="0 0 68 66"><path d="M11 8l1 18M44 14L30 31M56 48l-17-1" stroke-width="9"/></symbol>
-    <symbol id="fan" viewBox="0 0 68 66"><path d="M8 20l2 32M29 6l-9 42M50 24L30 51M59 45L37 60"/></symbol>
-    <symbol id="tris" viewBox="0 0 68 66"><path d="M2 50l12-9 3 14zM14 20l12-2-2 21zM39 13l13 6-15 21zM49 53l10-14 7 14z"/></symbol>
-    <symbol id="scribble" viewBox="0 0 68 66"><path d="M5 44C7 28 9 14 13 7c1 10 1 19 3 25 4-7 8-13 13-17-1 8-3 14-2 20 5-5 9-8 14-10-2 6-5 10-5 15 5-3 9-5 14-5-3 5-7 10-8 18"/></symbol>
-    <symbol id="bang" viewBox="0 0 68 66"><path d="M27 5l16 5-10 33-13-3zM23 50c7 0 7 10 0 10s-7-10 0-10z"/></symbol>
-    <symbol id="chat" viewBox="0 0 68 66"><path d="M45 51c18-10 14-44-13-44C2 7 0 49 30 51c3 0 5 0 7-1 3 5 8 8 13 9-3-3-5-5-5-8z"/><path d="M20 30h.1M32 30h.1M44 30h.1" stroke-width="6"/></symbol>
+    <symbol id="rays" viewBox="0 0 68 66"><path fill="var(--mark)" stroke="none" d="M9.8 37.4Q13.2 26.7 14.6 15.8A3.9 3.9 0 0 0 6.9 14.9Q7.6 26 6.3 37A1.8 1.8 0 0 0 9.8 37.4ZM25.4 44.2Q36.5 33.4 49 24A4.2 4.2 0 0 0 43 18Q32.2 29.1 22.8 41.6A1.8 1.8 0 0 0 25.4 44.2ZM30 60.3Q40.7 60.9 51.1 59.5A3.9 3.9 0 0 0 50 51.7Q39.9 55.2 29.5 56.7A1.8 1.8 0 0 0 30 60.3Z"/></symbol>
+    <symbol id="fan" viewBox="0 0 68 66"><path fill="var(--mark)" stroke="none" d="M7.2 36.1Q9.4 24.1 9.6 12.1A2.9 2.9 0 0 0 3.8 11.9Q5.2 24 4.6 36A1.3 1.3 0 0 0 7.2 36.1ZM18.9 37.6Q26.5 21.9 36.4 7.3A3.1 3.1 0 0 0 30.8 4.5Q22.6 19.9 16.6 36.5A1.3 1.3 0 0 0 18.9 37.6ZM27.9 45.8Q43.3 36.4 57.3 25A3.1 3.1 0 0 0 53.5 20.2Q40.6 32.9 26.3 43.7A1.3 1.3 0 0 0 27.9 45.8ZM30.6 57.4Q43.7 54.2 57.3 52.9A2.9 2.9 0 0 0 56 47.3Q42.8 50.1 30 54.9A1.3 1.3 0 0 0 30.6 57.4Z"/></symbol>
+    <symbol id="scribble" viewBox="0 0 68 66"><path stroke-width="4" d="M7 42C9 28 12 17 16 10c3 9 1 18 3 26 3-9 8-17 15-22 0 9-5 16-4 24 5-7 11-12 18-14-2 7-8 11-9 18 6-4 11-6 18-6-5 5-11 8-13 14"/></symbol>
+    <symbol id="chat" viewBox="0 0 68 66"><path stroke-width="4" d="M45 50c17-10 13-42-13-42C4 8 2 48 29 50c3 0 5 0 8-1 3 5 7 8 13 9-3-2-5-5-5-8z"/><path fill="var(--mark)" stroke="none" d="M17 29a3 3 0 1 0 6 0a3 3 0 1 0-6 0M29 29a3 3 0 1 0 6 0a3 3 0 1 0-6 0M41 29a3 3 0 1 0 6 0a3 3 0 1 0-6 0"/></symbol>
   </svg>
 
-  <a class="skip" href="#work">Skip to work</a>
+  <a class="skip" href="#ui">Skip to work</a>
   <header class="top">
     <a class="logo" href="#home">Ayesha Noor</a>
     <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
-    <nav id="menu" aria-label="Main"><a href="#work">Work</a><a href="#games">Games</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <nav id="menu" aria-label="Main"><a href="#ui">Work</a><a href="#games">Games</a><a href="#drawings">Drawings</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
   </header>
 
   <main>
@@ -39,24 +37,29 @@
       <div class="hero-text">
         <h1>Hi, I'm <span class="name">Ayesha Noor!<svg class="mark h4" viewBox="0 0 68 66" aria-hidden="true"><use href="#rays"/></svg></span></h1>
         <p class="big">I'm a 2D artist. I draw characters, worlds, game UI and cute little things for mobile games.</p>
-        <div class="actions"><a class="btn" href="#work">See my art</a><a class="btn soft" href="#contact">Say hello</a></div>
+        <div class="actions"><a class="btn" href="#ui">See my art</a><a class="btn soft" href="#contact">Say hello</a></div>
       </div>
       <div class="me-box"><img class="me" src="assets/ayesha.jpg" width="1100" height="1210" alt="Ayesha Noor smiling, in a black paisley bandana and dark coat, with city lights behind"><svg class="mark m1" viewBox="0 0 68 66" aria-hidden="true"><use href="#fan"/></svg><svg class="mark m2" viewBox="0 0 68 66" aria-hidden="true"><use href="#rays"/></svg></div>
     </section>
 
-    <section class="band work" id="work">
-      <div class="head art"><svg class="mark l" viewBox="0 0 68 66" aria-hidden="true"><use href="#scribble"/></svg><svg class="mark r" viewBox="0 0 68 66" aria-hidden="true"><use href="#rays"/></svg><h2>My art</h2><p>Tap a project to open it.</p></div>
+    <section class="band ui" id="ui">
+      <div class="head uiux"><svg class="mark l" viewBox="0 0 68 66" aria-hidden="true"><use href="#fan"/></svg><svg class="mark r" viewBox="0 0 68 66" aria-hidden="true"><use href="#fan"/></svg><h2>Game UI</h2><p>Full game projects, from art style to every screen.</p></div>
       <ul class="cards">
+        <li class="wide"><button class="card sky" type="button" data-project="sudokitty"><span class="cover"><img src="assets/ui/sudokitty-cover.jpg" loading="lazy" alt=""></span><span class="title">Sudokitty</span><span>Mascot, screens and UI kit for a cozy cat puzzle</span></button></li>
+        <li><button class="card butter" type="button" data-project="spider"><span class="cover"><img src="assets/ui/spider-cover.jpg" loading="lazy" alt=""></span><span class="title">Spider Fighter</span><span>Heroes, controls and 16 screens for an action game</span></button></li>
+        <li><button class="card lilac" type="button" data-project="elevator"><span class="cover"><img src="assets/ui/elevator-cover.jpg" loading="lazy" alt=""></span><span class="title">The Last Elevator</span><span>Characters, screens and UI kit for a horror game</span></button></li>
+      </ul>
+    </section>
+
+    <section class="band work" id="work">
+      <div class="head art"><svg class="mark l" viewBox="0 0 68 66" aria-hidden="true"><use href="#rays"/></svg><svg class="mark r" viewBox="0 0 68 66" aria-hidden="true"><use href="#rays"/></svg><h2>Game art</h2><p>Tap a project to open it.</p></div>
+      <ul class="cards">
+        <li class="wide"><button class="card c3 butter cast" type="button" data-project="cast"><span class="cover"><img src="assets/work/maya-happy.png" loading="lazy" alt=""><img src="assets/work/theo-happy.png" loading="lazy" alt=""><img src="assets/work/doctor-happy.png" loading="lazy" alt=""></span><span class="title">Maya, Theo and the doctor</span><span>Three characters, each with three expressions</span></button></li>
         <li><button class="card c3 sky" type="button" data-project="maps"><span class="cover"><img src="assets/work/map-candy.webp" loading="lazy" alt=""><img src="assets/work/map-farm.webp" loading="lazy" alt=""><img src="assets/work/map-beach.webp" loading="lazy" alt=""></span><span class="title">Level maps</span><span>Six little worlds for a mobile game</span></button></li>
         <li><button class="card pink" type="button" data-project="jaji"><span class="cover"><img src="assets/work/jaji.webp" loading="lazy" alt=""></span><span class="title">Jaji</span><span>Game character design</span></button></li>
         <li><button class="card lilac face" type="button" data-project="shaman"><span class="cover"><img src="assets/work/shaman.webp" loading="lazy" alt=""></span><span class="title">Nordic Shaman</span><span>Character for a AAA game art test</span></button></li>
         <li><button class="card c3 butter low" type="button" data-project="rooms"><span class="cover"><img src="assets/work/room-attic.webp" loading="lazy" alt=""><img src="assets/work/room-pink.webp" loading="lazy" alt=""><img src="assets/work/room-closet.webp" loading="lazy" alt=""></span><span class="title">Makeover game rooms</span><span>Backgrounds for a fashion game</span></button></li>
-        <li class="wide"><button class="card c3 lilac" type="button" data-project="charcoal"><span class="cover"><img src="assets/work/charcoal-1.jpg" loading="lazy" alt=""><img src="assets/work/charcoal-2.jpg" loading="lazy" alt=""><img src="assets/work/charcoal-3.jpg" loading="lazy" alt=""></span><span class="title">Abida Parveen</span><span>Charcoal portrait, from first sketch to finished drawing</span></button></li>
-        <li><button class="card c2 butter" type="button" data-project="portraits"><span class="cover"><img src="assets/work/portrait-old-man.jpg" loading="lazy" alt=""><img src="assets/work/portrait-beard.jpg" loading="lazy" alt=""></span><span class="title">Charcoal portraits</span><span>Faces drawn by hand</span></button></li>
-        <li><button class="card c2 pink" type="button" data-project="paintings"><span class="cover"><img src="assets/work/oil-painting.jpg" loading="lazy" alt=""><img src="assets/work/mixed-book.jpg" loading="lazy" alt=""></span><span class="title">Paintings</span><span>Oil on canvas and a 3D book piece</span></button></li>
         <li><button class="card mint" type="button" data-project="fantasy"><span class="cover"><img src="assets/work/fantasy.webp" loading="lazy" alt=""></span><span class="title">Fantasy bedroom</span><span>Environment design</span></button></li>
-        <li><button class="card c2 sky" type="button" data-project="sketches"><span class="cover"><img src="assets/work/sketch-2.webp" loading="lazy" alt=""><img src="assets/work/sketch-1.webp" loading="lazy" alt=""></span><span class="title">Pencil sketches</span><span>Portraits from my sketchbook</span></button></li>
-        <li><button class="card c3 pink book" type="button" data-project="books"><span class="cover"><img src="assets/work/book-cat.png" loading="lazy" alt=""><img src="assets/work/book-turtle.png" loading="lazy" alt=""><img src="assets/work/book-chick.png" loading="lazy" alt=""></span><span class="title">Children's books</span><span>Line art to colour in</span></button></li>
         <li class="card mint asmr">
           <div class="cover compare" id="compare">
             <img src="assets/work/asmr-after.webp" loading="lazy" alt="After: the patient healed, with styled hair">
@@ -70,7 +73,7 @@
     </section>
 
     <section class="band games" id="games">
-      <div class="head play"><svg class="mark l" viewBox="0 0 68 66" aria-hidden="true"><use href="#tris"/></svg><svg class="mark r" viewBox="0 0 68 66" aria-hidden="true"><use href="#bang"/></svg><h2>Games I worked on</h2><p>33 games, all on Google Play.</p></div>
+      <div class="head"><h2>Games I worked on</h2><p>33 games, all on Google Play.</p></div>
       <h3 class="group">Puzzle, casual and action</h3>
       <p class="did">What I did: 2D game art and UI/UX</p>
       <ul class="grid small">
@@ -110,6 +113,17 @@
         <li><a href="https://play.google.com/store/apps/details?id=com.dlg.iq.braintest.mind.puzzle.game" target="_blank" rel="noopener"><img src="assets/games/brain-king.webp" width="240" height="240" loading="lazy" alt=""><h3>Brain King IQ Test Puzzle Game</h3><p>UI and level art, levels 1 to 200</p></a></li>
         <li><a href="https://play.google.com/store/apps/details?id=com.sg.hospital.simulator.game" target="_blank" rel="noopener"><img src="assets/games/doctor-surgery.webp" width="240" height="240" loading="lazy" alt=""><h3>Doctor Surgery Hospital Games</h3><p>Assets, characters, some levels</p></a></li>
         <li><a href="https://play.google.com/store/apps/details?id=com.goxo.doctor.heart.surgery.game" target="_blank" rel="noopener"><img src="assets/games/hospital-surgeon.webp" width="240" height="240" loading="lazy" alt=""><h3>Hospital Surgeon: Doctor Game</h3><p>My first game: characters, level art</p></a></li>
+      </ul>
+    </section>
+
+    <section class="band drawn" id="drawings">
+      <div class="head draw"><svg class="mark l" viewBox="0 0 68 66" aria-hidden="true"><use href="#scribble"/></svg><svg class="mark r" viewBox="0 0 68 66" aria-hidden="true"><use href="#scribble"/></svg><h2>Drawings and paintings</h2><p>Charcoal, pencil, oil paint and line art.</p></div>
+      <ul class="cards">
+        <li class="wide"><button class="card c3 lilac" type="button" data-project="charcoal"><span class="cover"><img src="assets/work/charcoal-1.jpg" loading="lazy" alt=""><img src="assets/work/charcoal-2.jpg" loading="lazy" alt=""><img src="assets/work/charcoal-3.jpg" loading="lazy" alt=""></span><span class="title">Abida Parveen</span><span>Charcoal portrait, from first sketch to finished drawing</span></button></li>
+        <li><button class="card c2 butter" type="button" data-project="portraits"><span class="cover"><img src="assets/work/portrait-old-man.jpg" loading="lazy" alt=""><img src="assets/work/portrait-beard.jpg" loading="lazy" alt=""></span><span class="title">Charcoal portraits</span><span>Faces drawn by hand</span></button></li>
+        <li><button class="card c2 pink" type="button" data-project="paintings"><span class="cover"><img src="assets/work/oil-painting.jpg" loading="lazy" alt=""><img src="assets/work/mixed-book.jpg" loading="lazy" alt=""></span><span class="title">Paintings</span><span>Oil on canvas and a 3D book piece</span></button></li>
+        <li><button class="card c2 sky" type="button" data-project="sketches"><span class="cover"><img src="assets/work/sketch-2.webp" loading="lazy" alt=""><img src="assets/work/sketch-1.webp" loading="lazy" alt=""></span><span class="title">Pencil sketches</span><span>Portraits from my sketchbook</span></button></li>
+        <li><button class="card c3 pink book" type="button" data-project="books"><span class="cover"><img src="assets/work/book-cat.png" loading="lazy" alt=""><img src="assets/work/book-turtle.png" loading="lazy" alt=""><img src="assets/work/book-chick.png" loading="lazy" alt=""></span><span class="title">Children's books</span><span>Line art to colour in</span></button></li>
       </ul>
     </section>
 

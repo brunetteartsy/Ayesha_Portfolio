@@ -54,14 +54,16 @@ a { color: inherit; }
 .band { position: relative; padding: clamp(80px, 9vw, 130px) max(var(--gutter), calc((100vw - 1120px) / 2)); background: var(--c); }
 .band::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 22px; margin-bottom: -1px; background: radial-gradient(circle at 50% 100%, var(--c) 21px, transparent 22px) center bottom / 44px 22px repeat-x; }
 .hero { --mark: #a78bea; }   /* --mark is the colour of the hand-drawn marks */
+.ui { --c: var(--pink); --mark: #ff7ea6; }
 .work { --c: #fff; --mark: #ff8fb2; }
-.games { --c: var(--butter); --mark: #f3ab3c; }
+.games { --c: var(--butter); }
+.drawn { --c: var(--mint); --mark: #55bd90; }
 .about { --c: var(--sky); --mark: #5fb4ea; }
 .says { --c: #fff; --mark: #62c79c; }
 .contact { --c: var(--pink); --mark: #ff7ea6; }
 .head { position: relative; text-align: center; margin-bottom: clamp(44px, 5vw, 72px); }
 .head p { margin-top: 10px; font-size: 20px; }
-.art { --w: 1.6; } .play { --w: 4.7; } .kind { --w: 2.8; }   /* half the title width, in letters */
+.uiux { --w: 2.2; } .art { --w: 2.3; } .draw { --w: 6; } .kind { --w: 2.8; }   /* half the title width, in letters */
 .head .mark { top: -14px; }
 .head .l { right: calc(50% + var(--fs) * var(--w) + 10px); }
 .head .r { left: calc(50% + var(--fs) * var(--w) + 10px); }
@@ -81,6 +83,13 @@ button.card:hover { transform: rotate(-1deg) translateY(-6px); }
 .face .cover img { object-position: 50% 12%; }
 .wide { grid-column: 1 / -1; }
 .wide .cover { aspect-ratio: 2.3 / 1; }
+.ui .cover { aspect-ratio: 1.6; }
+.ui .wide .cover { aspect-ratio: 1400 / 670; }
+.ui .cover img { object-position: left; }
+.wide .cast .cover, #v-art.cast { --a: #ffd3e1; --b: #cfeaff; --d: #cdf0df; }
+.cast .cover img, #v-art.cast img { background: var(--a); object-position: top; }
+.cast .cover img:nth-child(2), #v-art.cast img:nth-child(n + 4) { background: var(--b); }
+.cast .cover img:nth-child(3), #v-art.cast img:nth-child(n + 7) { background: var(--d); }
 .low .cover img { object-position: bottom; }
 .book .cover { background: var(--white); padding: 24px; gap: 24px; }
 .book .cover img { object-fit: contain; }
@@ -146,6 +155,8 @@ dialog::backdrop { background: rgb(73 60 105 / .55); }
 #v-art img { width: 100%; border-radius: 26px; }
 #v-art.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 #v-art.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#v-art.case { gap: 0; border-radius: 26px; overflow: hidden; }
+#v-art.case img { border-radius: 0; }
 #v-art.line img { height: 230px; object-fit: contain; border-radius: 0; padding: 14px; }
 
 @media (max-width: 1000px) {
@@ -164,11 +175,14 @@ dialog::backdrop { background: rgb(73 60 105 / .55); }
   .hero { gap: 40px; padding-top: 28px; padding-bottom: 110px; }
   .me { max-width: 300px; }
   .mark { width: 48px; height: 47px; }
-  .play { --w: 2.6; }
+  .draw { --w: 2.6; }
+  .draw .mark { top: -46px; }
   .m1 { width: 66px; height: 64px; }
   .me-box { max-width: 300px; }
   .cards { gap: 28px; }
   .wide .cover { aspect-ratio: 4 / 3; }
+  .wide .cast .cover { aspect-ratio: 2.2; }
+  .ui .wide .cover { aspect-ratio: 1400 / 670; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 18px; }
   .grid li:last-child { grid-column: 1 / -1; }
   .grid img { width: 112px; height: 112px; border-radius: 32px; }
@@ -182,6 +196,7 @@ dialog::backdrop { background: rgb(73 60 105 / .55); }
   .jobs li > span:last-child { grid-column: 1; }
   #v-art { gap: 12px; } #v-art img { border-radius: 14px; }
   #v-art.three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #v-art.cast { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   #v-art.line img { height: 150px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }

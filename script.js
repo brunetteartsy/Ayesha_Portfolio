@@ -1,5 +1,13 @@
 // Projects: add an image to assets/work and list it here to show it
 const projects = {
+  sudokitty: { title: 'Sudokitty', text: 'Cat Logic Puzzle: a cozy pastel game with its own tabby mascot.', cls: 'case',
+    art: ['../ui/sudokitty.jpg'] },
+  spider: { title: 'Spider Fighter', text: 'City Battle: comic style heroes and UI for a mobile action game.', cls: 'case',
+    art: ['../ui/spider.jpg'] },
+  elevator: { title: 'The Last Elevator', text: 'A dark survival horror game for mobile. Not everyone waiting is human.', cls: 'case',
+    art: ['../ui/elevator.jpg'] },
+  cast: { title: 'Maya, Theo and the doctor', text: 'Character design with a neutral, a happy and a confused expression for each.', cls: 'three cast',
+    art: ['maya-neutral.png', 'maya-happy.png', 'maya-confused.png', 'theo-neutral.png', 'theo-happy.png', 'theo-confused.png', 'doctor-neutral.png', 'doctor-happy.png', 'doctor-confused.png'] },
   maps: { title: 'Level maps', text: 'Six worlds for a mobile game. Each path leaves room for the level buttons.', cls: 'three',
     art: ['map-snow.webp', 'map-candy.webp', 'map-farm.webp', 'map-desert.webp', 'map-beach.webp', 'map-ice.webp'] },
   jaji: { title: 'Jaji', text: 'A game character with her palette, outfit colours and the steps from line to finished art.',
