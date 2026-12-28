@@ -16,7 +16,8 @@ const projects = {
     art: ['shaman.webp', 'shaman-process.webp', 'shaman-details.webp'] },
   rooms: { title: 'Makeover game rooms', text: 'Backgrounds for a fashion game, with clear floor space for the character.', cls: 'three',
     art: ['room-attic.webp', 'room-pink.webp', 'room-closet.webp'] },
-  fantasy: { title: 'Fantasy bedroom', text: 'A room at night, lit by one lamp and a candle.', art: ['fantasy.webp'] },
+  fantasy: { title: 'Fantasy bedroom', text: 'A room at night, lit by one lamp and a candle. The first sketch is below.',
+    art: ['fantasy.webp', 'fantasy-sketch.jpg'] },
   charcoal: { title: 'Abida Parveen', text: 'Fan art portrait in charcoal on scholar sheet, September 2026.', cls: 'three',
     art: ['charcoal-1.jpg', 'charcoal-2.jpg', 'charcoal-3.jpg'] },
   portraits: { title: 'Charcoal portraits', text: 'Portraits drawn by hand in charcoal.', cls: 'two',
@@ -24,9 +25,7 @@ const projects = {
   paintings: { title: 'Paintings', text: 'An oil painting on canvas, and a painted sunset with a book and tree built up in 3D.', cls: 'two',
     art: ['oil-painting.jpg', 'mixed-book.jpg'] },
   sketches: { title: 'Pencil sketches', text: 'Portraits from my sketchbook.', cls: 'three',
-    art: ['sketch-1.webp', 'sketch-2.webp', 'sketch-3.webp', 'sketch-4.webp', 'sketch-5.jpg'] },
-  books: { title: "Children's books", text: 'Line art made in Illustrator for children to colour in.', cls: 'three line',
-    art: ['book-cat.png', 'book-turtle.png', 'book-chick.png', 'book-bath.png', 'book-hedgehog.png', 'book-dolphin.png', 'book-giraffe.png', 'book-cup.png', 'book-nest.png'] }
+    art: ['sketch-1.webp', 'sketch-2.webp', 'sketch-3.webp', 'sketch-4.webp', 'sketch-5.jpg'] }
 };
 const $ = id => document.getElementById(id);
 
